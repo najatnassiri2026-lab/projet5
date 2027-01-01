@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+        <form>
+        <center><h2>Rèservation de voyage</h2></center>
+        <fieldset>
+            <legend>information personnelles</legend>
+            <label for="nom">1.Nom<span style="color: red;">*</span></label><br>
+            <input type="text" style="width: 350px;" placeholder="Nom complet" id="nom" name="nom" required><br><br>
+            <label for="Email">2.Email<span style="color: red;">*</span></label><BR>
+            <input type="text"style="width: 350px;" placeholder="Exemple @email.com" id="Email" name="Email" required ><br><br>
+            <label for="Tèlèphone">3.Tèlèphone<span style="color: red;">*</span></label><br>
+            <input type="text" style="width: 350px;" placeholder="par ex:+212......" id="Tèlèphone" name="Tèlèphone" required>
+        </fieldset> 
+        <fieldset>
+            <legend>Destination:</legend>
+            <label for="Pays">1.Pays</label><br>
+            <textarea rows="6" cols="50">Dècrirez Votre Destination souhaitèe</textarea><br><br>
+            <label for="date de dèpart">2.Date de dèpart <span style="color: red;">*</span></label><br>
+            <input type="date"><br><br>
+            <label for="ville de dèpart">3.Ville de dèpart</label><br>
+            <select>
+                <option value="">Sèlectionner</option>
+                <option value="Ourzazate">Ourzazate</option>
+                <option value="Agadir">Agadir</option>
+                <option value="Errachidia">Errachidia</option>
+                <option value="Zagora">Zagora</option>
+            </select>
+        </fieldset>
+        <fieldset>
+            <legend>Options de paierment:</legend>
+            <label for="">Type de paiement</label>
+            <ol>
+                <li>
+                    <input value="Carte bancaire" type="radio" name="ma">
+                    <label>Carte bancaire</label>
+                </li>
+                <li>
+                    <input type="radio" value="PayPal" name="ma">
+                    <label>PayPal</label>
+                </li>
+                <li>
+                    <input type="radio" value="Virement bancaire" name="ma">
+                    <label>Virement bancaire</label>
+                </li>
+            </ol>
+            <label >2.Nombre de personnes <span style="color: red;">*</span></label><br>
+            <input type="number" style="width: 350px;" value="1"><BR><br>
+            <label>3.Budget de maximum(MAD)<span style="color: red;">*</span></label><br>
+            <input type="text" style="width: 350px;" placeholder="ex: 5000"><br><br>
+            <label>4.Commentaires</label><br>
+            <textarea rows="6" cols="50" >Informations supplèmentaires</textarea><br><br>
+            <input type="checkbox" value="Assurance annulation">
+            <label>Assurance annulation</label>
+        </fieldset>
+       <center><button type="reset">annuler</button> <button>valider</button> 
+        <a href="pour plus d'info veullez nous contacter">pour plus d'info veullez nous contacter</a></center>
+        <a href="mailto:contact_info@gmial.com">pour plus d'information</a>
+        </form>
+    </body>
+</html>
